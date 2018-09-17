@@ -5,6 +5,15 @@
 - Reliable Autonomic Distributed Object Store(신뢰할 수 있는 자동 분산 오브젝트 스토어)의 줄임말
 - 가변 길이의 오브젝트에 대한 극도(extremely)로 스케일 가능한 스토리지 서비스
 
+### RADOS 특징
+- Reliable: Multiple Replicas
+- Autonomous: Self Healing; auto Recovering, maintain every single piece of data
+- Distributed: Data / Replicas spread across nodes/racks/DataCenters
+- Scalable: CERN(유럽 물리 입자 연구소)에서 10,000 vm가 돌고 있음. 꽤 scalable.
+- Client는 Data에 바로 접근가능
+- Copy-on-write로 공간을 절약함
+
+
 ## Install
 - [[링크|ceph-install]]
 
@@ -25,9 +34,11 @@
 
 ### Rados GW
 - S3나 Swift을 통해서 Rados cluster에 저장
+- RestAPI
 
 ### RBD
 - RADOS의 이미지 저장소 
+- Openstack interface with RADOS
 
 
 ### Object Storage
