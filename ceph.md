@@ -30,7 +30,7 @@
 - `Ceph FS`은 직접적으로 RADOS에 접근이 가능하지만 `RADOS gateway`와 `RBD`는 `librados`를 통해서 접근 해야함
 
 ### librados
--C, C++, JAVA, Python 사용 가능하며 TCP/IP 통신을 기반한 raw socket를 사용하여 통신이 이루어진다. HTTP를 사용하지 않고 direct로 연결이 되기 때문에 HTTP overhead를 가지지 않는다.
+- C, C++, JAVA, Python 사용 가능하며 TCP/IP 통신을 기반한 raw socket를 사용하여 통신이 이루어진다. HTTP를 사용하지 않고 direct로 연결이 되기 때문에 HTTP overhead를 가지지 않는다.
 
 ### Rados GW
 - S3나 Swift을 통해서 Rados cluster에 저장
@@ -42,8 +42,6 @@
 
 
 ### Object Storage
-- Reliable Autonomic Distributed Object Store(신뢰할 수 있는 자동 분산 오브젝트 스토어)의 줄임말
-- 가변 길이의 오브젝트에 대한 극도(extremely)로 스케일 가능한 스토리지 서비스
 - RADOS Block Device, RADOS Gateway 및 Ceph File System을 제공
 - `librados`는 C, C++, JAVA, Python으로 구현되어있음
 
