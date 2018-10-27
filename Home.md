@@ -3,4 +3,4 @@ Welcome to the openstack-study wiki!
 - [[Glance 조사|Glance]]
 - [[k8s 조사|k8s]]
 ---
-[18.10.08] 기록
+- [[18.10.02] 기록]
